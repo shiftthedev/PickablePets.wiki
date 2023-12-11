@@ -17,7 +17,7 @@ Initial Release
     * This block can be configured by right-clicking it with a pet
     * If the pet dies it can be revived by right-clicking with the revive item (default: Diamond)
 * Added configurable limit to how many pets can a player have in the inventory (default: Disabled)e
-* Fixed issue preventing Horses to be picked up in versions bellow 1.19.4
+* Fixed issue preventing Horses to be picked up in versions previous to 1.19.4
 * Fixed visual bug with some Alex's Caves pets
   
 Revive Altar Recipe  
