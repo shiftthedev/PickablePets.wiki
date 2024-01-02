@@ -25,3 +25,9 @@ Revive Altar Recipe
   
 Revive Altar Recipe - 1.16.5  
 ![](https://github.com/shiftthedev/PickablePets/blob/main/revive_altar_1165.png)
+
+***
+
+### 1.2.1
+* Fix server crashs
+* Improved server-client
