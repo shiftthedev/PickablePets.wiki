@@ -29,5 +29,6 @@ Revive Altar Recipe - 1.16.5
 ***
 
 ### 1.2.1
+* Fixed JEI / NEI / REI crash
 * Fixed server crashs
 * Improved server-client
